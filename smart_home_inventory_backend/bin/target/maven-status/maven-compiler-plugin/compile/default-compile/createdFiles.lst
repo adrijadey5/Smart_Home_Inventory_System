@@ -1,0 +1,6 @@
+com\smarthome\inventory\Spark.class
+com\smarthome\inventory\controller\InventoryController.class
+com\smarthome\inventory\util\DBUtil.class
+com\smarthome\inventory\dao\ItemDao.class
+com\smarthome\inventory\model\Item.class
+com\smarthome\inventory\App.class

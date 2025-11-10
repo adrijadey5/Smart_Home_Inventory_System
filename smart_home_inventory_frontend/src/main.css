@@ -1,0 +1,26 @@
+/* Tailwind base styles */
+@tailwind base;
+
+/* Tailwind component classes */
+@tailwind components;
+
+/* Tailwind utility classes */
+@tailwind utilities;
+
+/* Optional: your custom global styles */
+body {
+  font-family: 'Inter', sans-serif; /* You can use any font you like */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+input, select {
+  outline: none;
+}

@@ -1,0 +1,81 @@
+# ===================================
+# 🌐 FRONTEND (React + Vite + Tailwind)
+# ===================================
+smart_home_inventory_frontend/node_modules/
+smart_home_inventory_frontend/dist/
+smart_home_inventory_frontend/.env
+smart_home_inventory_frontend/.env.local
+smart_home_inventory_frontend/.cache/
+smart_home_inventory_frontend/.vite/
+smart_home_inventory_frontend/.DS_Store
+smart_home_inventory_frontend/npm-debug.log*
+smart_home_inventory_frontend/yarn-debug.log*
+smart_home_inventory_frontend/yarn-error.log*
+
+# ===================================
+# ☕ BACKEND (Java + Spark + Maven)
+# ===================================
+smart_home_inventory_backend/target/
+smart_home_inventory_backend/bin/
+smart_home_inventory_backend/.classpath
+smart_home_inventory_backend/.project
+smart_home_inventory_backend/.settings/
+smart_home_inventory_backend/.idea/
+smart_home_inventory_backend/*.iml
+smart_home_inventory_backend/.apt_generated/
+smart_home_inventory_backend/.apt_generated_tests/
+smart_home_inventory_backend/logs/
+smart_home_inventory_backend/temp/
+
+# ===================================
+# 🧾 APP DATA / GENERATED FILES
+# ===================================
+# Barcode or generated images (optional paths)
+smart_home_inventory_backend/barcodes/
+smart_home_inventory_backend/generated/
+smart_home_inventory_backend/uploads/
+smart_home_inventory_backend/output/
+smart_home_inventory_backend/screenshots/
+
+# Log files
+*.log
+
+# ===================================
+# 🧠 GENERAL
+# ===================================
+*.class
+*.jar
+*.war
+*.ear
+*.tmp
+*.swp
+*.bak
+
+# ===================================
+# 🪟 WINDOWS & SYSTEM FILES
+# ===================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ===================================
+# 🧰 EDITOR / IDE CONFIG FILES
+# ===================================
+.vscode/
+.idea/
+.classpath
+.project
+.settings/
+
+# ===================================
+# 🧪 TEST & BUILD ARTIFACTS
+# ===================================
+**/__pycache__/
+**/.pytest_cache/
+**/.coverage
+coverage/
+build/
+out/
+
